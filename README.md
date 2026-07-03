@@ -1,1 +1,1 @@
-<https://design.detik.com/modules/cb-balinusra2026>
+<https://[internal-cdn-host]/modules/cb-balinusra2026>
